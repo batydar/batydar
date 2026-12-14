@@ -11,7 +11,7 @@ Modüler backend sistemleri ve 2D oyun dünyaları geliştiriyorum. Spagetti kod
 ### 🚀 Neler Üzerinde Çalışıyorum?
 
 - **Modüler Discord Botu:** Node.js tabanlı; RPG zindanları, crafting ve kapalı ekonomi dinamiklerine sahip, parçalara ayrılmış genişletilebilir ekosistem.
-- **3D Oyun Geliştirme:** Yapay zeka entegrasyonlu iş akışıyla (Google Antigravity) Godot Engine üzerinde 3D FPS projeleri.
+- **3D Oyun Geliştirme:** Godot Engine üzerinde 3D FPS projeleri.
 - **Sıra Tabanlı 3D Kart Oyunu:** Babylon.js ve Vanilla JS ile element/güçlendirme mekaniklerine dayalı taktiksel motor.
 - **Web Entegreli Satranç:** Express ve Socket.io ile çalışan, FEN notasyonu işleme yeteneğine sahip interaktif web satrancı.
 

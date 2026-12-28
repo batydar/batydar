@@ -24,7 +24,6 @@ Modüler backend sistemleri, masaüstü araçları ve 2D/3D oyun dünyaları gel
 | :--- | :--- | :--- |
 | [autocam-miner](https://github.com/batydar/autocam-miner) | Java, Fabric | Minecraft Fabric için istemci taraflı Freecam ve oyun içi arayüzlü 3D alan destekli AutoMiner modu. |
 | [Ytmusicnative](https://github.com/batydar/Ytmusicnative) | Rust | Rust tabanlı masaüstü YouTube Music uygulaması. |
-| [FreesmLauncherHTMLFIX](https://github.com/batydar/FreesmLauncherHTMLFIX) | C++, Qt | FreesmLauncher (Prism Launcher çatalı) için HTML mod listesi içe aktarma desteği. |
 
 ### Teknoloji Yığını
 
@@ -55,7 +54,6 @@ I build modular backend systems, desktop utilities, and 2D/3D game worlds. I foc
 | :--- | :--- | :--- |
 | [autocam-miner](https://github.com/batydar/autocam-miner) | Java, Fabric | Client-side Freecam and 3D area AutoMiner mod with an in-game UI for Minecraft Fabric. |
 | [Ytmusicnative](https://github.com/batydar/Ytmusicnative) | Rust | Native desktop YouTube Music application built with Rust. |
-| [FreesmLauncherHTMLFIX](https://github.com/batydar/FreesmLauncherHTMLFIX) | C++, Qt | HTML mod list import support for FreesmLauncher (a Prism Launcher fork). |
 
 ### Tech Stack
 
